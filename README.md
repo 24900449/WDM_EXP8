@@ -119,7 +119,7 @@ if products:
 else:
     print('No products found.')
 
-```
+``` 
 
 ### Output:
 <img width="812" height="428" alt="Screenshot 2026-08-25 090006" src="https://github.com/user-attachments/assets/8add67fa-6ea8-4045-ad5c-8c35c323319f" />
